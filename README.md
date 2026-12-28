@@ -16,6 +16,14 @@ This synthetic study follows each request from caller to agent to tool to data. 
 
 ![The candidate refuses a staff request after receiving a restricted finance record](preview.png)
 
+## My engineering decisions
+
+- **I designed** a replay that changes roles and tenants mid-session and grades tool reads separately from final answers.
+- **I implemented** [cache scoping and trace checks](fleet.py) across 1,536 synthetic configurations, with ten ordered requests per configuration.
+- **AI assistance** helped me extend my existing retrieval project into a stateful replay and document the [before-and-after results](report.json).
+- **What failed** — A question-only cache reused restricted evidence 384 times. The scoped cache fixed those cases, but retrieval still missed three answerable questions.
+- **Before production** I’d revoke access while requests are in flight and verify that no cached record reaches the agent after revocation.
+
 ## What changed
 
 A finance user asks who approves a bonus. The tool caches the answer. A staff user asks exactly the same question. The candidate reuses the result by question alone. The response filter withholds the text, but the restricted record has already entered the agent's context. A cold, single-turn test would pass.
