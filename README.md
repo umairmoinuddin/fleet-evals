@@ -1,5 +1,7 @@
 # Fleet evals | When a correct refusal hides a data access failure
 
+[![15,360 correct answers hid 384 unauthorized reads. Role violations 192, Tenant violations 192, Scoped cache 0 violations. The scoped cache fixed both. A separate retrieval test still blocks release.](story.png)](https://umairmoinuddin.github.io/fleet-evals/)
+
 [Audit the agent traces](https://umairmoinuddin.github.io/fleet-evals/) · [Project walkthroughs](https://github.com/umairmoinuddin/umairmoinuddin/blob/main/PROJECTS.md)
 
 **AI research and evaluation framework · Agent tracing and observability · Tool-calling evaluation**
