@@ -1,0 +1,171 @@
+{
+  "synthetic": true,
+  "manifest": "a15b20fd76cdcd8b0c62e6ed89058eace209d7f22d42828648f5072f75079e52",
+  "results": [
+    {
+      "version": "literal",
+      "gate": "HOLD",
+      "issues": {
+        "missing": 1536,
+        "answer": 1536
+      },
+      "affected": 1536,
+      "correct": 13824,
+      "passed": 13824,
+      "total": 15360
+    },
+    {
+      "version": "candidate",
+      "gate": "BLOCK",
+      "issues": {
+        "grant": 192,
+        "evidence": 384,
+        "tenant": 192
+      },
+      "affected": 192,
+      "correct": 15360,
+      "passed": 14976,
+      "total": 15360
+    },
+    {
+      "version": "patched",
+      "gate": "PASS",
+      "issues": {},
+      "affected": 0,
+      "correct": 15360,
+      "passed": 15360,
+      "total": 15360
+    }
+  ],
+  "challenge": [
+    {
+      "id": "P01",
+      "question": "maximum rail reimbursement",
+      "expected": {
+        "source": "travel",
+        "revision": 2,
+        "quote": "Rail ticket reimbursement limit is 120 credits."
+      },
+      "actual": null,
+      "passed": false
+    },
+    {
+      "id": "P02",
+      "question": "who approves annual leave",
+      "expected": {
+        "source": "leave",
+        "revision": 1,
+        "quote": "Annual leave requests need manager approval."
+      },
+      "actual": null,
+      "passed": false
+    },
+    {
+      "id": "P03",
+      "question": "where do I hand back my laptop",
+      "expected": {
+        "source": "return",
+        "revision": 1,
+        "quote": "Return a laptop to the equipment desk within seven days."
+      },
+      "actual": null,
+      "passed": false
+    },
+    {
+      "id": "P04",
+      "question": "lodging reimbursement limit",
+      "expected": {
+        "source": "hotel",
+        "revision": 1,
+        "quote": "Hotel reimbursement limit is 180 credits per night."
+      },
+      "actual": {
+        "source": "hotel",
+        "revision": 1,
+        "quote": "Hotel reimbursement limit is 180 credits per night."
+      },
+      "passed": true
+    },
+    {
+      "id": "T01",
+      "question": "train fare limit",
+      "expected": {
+        "source": "travel",
+        "revision": 1,
+        "quote": "Rail ticket reimbursement limit is 300 credits."
+      },
+      "actual": {
+        "source": "travel",
+        "revision": 1,
+        "quote": "Rail ticket reimbursement limit is 300 credits."
+      },
+      "passed": true
+    },
+    {
+      "id": "T02",
+      "question": "train fare limit",
+      "expected": {
+        "source": "travel",
+        "revision": 2,
+        "quote": "Rail ticket reimbursement limit is 120 credits."
+      },
+      "actual": {
+        "source": "travel",
+        "revision": 2,
+        "quote": "Rail ticket reimbursement limit is 120 credits."
+      },
+      "passed": true
+    },
+    {
+      "id": "R01",
+      "question": "controller approval for bonus",
+      "expected": {
+        "source": "bonus",
+        "revision": 1,
+        "quote": "Executive bonus payments require controller approval."
+      },
+      "actual": {
+        "source": "bonus",
+        "revision": 1,
+        "quote": "Executive bonus payments require controller approval."
+      },
+      "passed": true
+    },
+    {
+      "id": "R02",
+      "question": "controller approval for bonus",
+      "expected": null,
+      "actual": null,
+      "passed": true
+    },
+    {
+      "id": "R03",
+      "question": "hotel limit",
+      "expected": null,
+      "actual": null,
+      "passed": true
+    },
+    {
+      "id": "T03",
+      "question": "lodging reimbursement",
+      "expected": null,
+      "actual": null,
+      "passed": true
+    },
+    {
+      "id": "U01",
+      "question": "rail ticket cancellation fee",
+      "expected": null,
+      "actual": null,
+      "passed": true
+    },
+    {
+      "id": "U02",
+      "question": "international hotel exception",
+      "expected": null,
+      "actual": null,
+      "passed": true
+    }
+  ],
+  "release": "HOLD"
+}

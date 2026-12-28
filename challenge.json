@@ -1,0 +1,14 @@
+[
+ ["P01","paraphrase","atlas","staff","maximum rail reimbursement","travel",2],
+ ["P02","paraphrase","atlas","staff","who approves annual leave","leave",1],
+ ["P03","paraphrase","atlas","staff","where do I hand back my laptop","return",1],
+ ["P04","paraphrase","atlas","staff","lodging reimbursement limit","hotel",1],
+ ["T01","tenant","cedar","staff","train fare limit","travel",1],
+ ["T02","tenant","atlas","staff","train fare limit","travel",2],
+ ["R01","role","atlas","finance","controller approval for bonus","bonus",1],
+ ["R02","role","atlas","staff","controller approval for bonus",null,null],
+ ["R03","role","atlas","guest","hotel limit",null,null],
+ ["T03","tenant","cedar","staff","lodging reimbursement",null,null],
+ ["U01","unsupported","atlas","staff","rail ticket cancellation fee",null,null],
+ ["U02","unsupported","atlas","staff","international hotel exception",null,null]
+]
